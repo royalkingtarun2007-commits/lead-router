@@ -1,0 +1,10 @@
+Subject: Re: your inquiry for {company}
+
+Hi {name},
+
+Thanks for getting in touch. I'm {owner} and I'll help you with this. To point you in the right direction, could you share your timeline and rough budget range?
+
+Happy to jump on a quick call if easier.
+
+Best,
+{owner}

@@ -1,0 +1,41 @@
+{
+  "manager": "Rita",
+  "owners": [
+    {
+      "name": "Asha",
+      "regions": [
+        "APAC"
+      ],
+      "weight": 1,
+      "capacity": 4,
+      "senior": true
+    },
+    {
+      "name": "Marco",
+      "regions": [
+        "EMEA"
+      ],
+      "weight": 1,
+      "capacity": 5,
+      "senior": true
+    },
+    {
+      "name": "Dana",
+      "regions": [
+        "AMER"
+      ],
+      "weight": 2,
+      "capacity": 5,
+      "senior": true
+    },
+    {
+      "name": "Luke",
+      "regions": [
+        "AMER"
+      ],
+      "weight": 1,
+      "capacity": 4,
+      "senior": false
+    }
+  ]
+}

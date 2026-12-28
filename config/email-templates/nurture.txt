@@ -1,0 +1,8 @@
+Subject: Thanks for your interest, {name}
+
+Hi {name},
+
+Thanks for reaching out. I've attached a short overview of what we do for companies like {company}. If anything stands out, reply here and {owner} will follow up personally.
+
+Best,
+The team

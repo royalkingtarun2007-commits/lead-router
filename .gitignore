@@ -1,0 +1,26 @@
+# Secrets & environment
+.env
+.env.*
+!.env.example
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Local runtime state & databases
+data/
+*.db
+*.sqlite
+*.sqlite3
+demo/output/
+
+# Private business/outreach files & local backups
+sales/
+*.bak
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

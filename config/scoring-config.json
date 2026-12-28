@@ -1,0 +1,77 @@
+{
+  "size_points": [
+    {
+      "min": 1000,
+      "pts": 30
+    },
+    {
+      "min": 200,
+      "pts": 20
+    },
+    {
+      "min": 20,
+      "pts": 12
+    },
+    {
+      "min": 1,
+      "pts": 5
+    }
+  ],
+  "unknown_size_points": 8,
+  "free_email_domains": [
+    "gmail.com",
+    "yahoo.com",
+    "outlook.com",
+    "hotmail.com"
+  ],
+  "corporate_email_points": 10,
+  "valid_phone_points": 5,
+  "source_points": {
+    "booking": 15,
+    "form": 8,
+    "email": 5,
+    "webhook": 5
+  },
+  "target_industries": [
+    "marketing",
+    "software",
+    "consulting",
+    "staffing",
+    "saas",
+    "finance"
+  ],
+  "industry_points": 10,
+  "intent_positive": {
+    "budget": 10,
+    "approved": 8,
+    "asap": 8,
+    "urgent": 8,
+    "this month": 8,
+    "proposal": 6,
+    "quote": 6,
+    "retainer": 6,
+    "demo": 6
+  },
+  "intent_cap": 30,
+  "intent_negative": {
+    "just browsing": -15,
+    "just looking": -15,
+    "sometime": -6,
+    "no rush": -8
+  },
+  "spam_terms": [
+    "guaranteed rankings",
+    "buy now",
+    "crypto",
+    "casino"
+  ],
+  "spam_penalty": -40,
+  "vip_domains": [
+    "globex.com"
+  ],
+  "tiers": {
+    "enterprise": 70,
+    "mid_market": 40
+  },
+  "review_confidence_below": 0.6
+}

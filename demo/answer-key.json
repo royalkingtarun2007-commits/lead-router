@@ -1,0 +1,102 @@
+{
+  "L01": {
+    "status": "processed",
+    "tier": "enterprise",
+    "owner": "Dana"
+  },
+  "L02": {
+    "status": "processed",
+    "tier": "mid_market",
+    "owner": "Luke"
+  },
+  "L03": {
+    "status": "processed",
+    "tier": "enterprise",
+    "owner": "Marco",
+    "sla": "escalated"
+  },
+  "L04": {
+    "status": "duplicate_skipped"
+  },
+  "L05": {
+    "status": "updated_existing",
+    "tier": "enterprise",
+    "owner": "Dana"
+  },
+  "L06": {
+    "status": "rejected_invalid"
+  },
+  "L07": {
+    "status": "processed",
+    "tier": "nurture",
+    "owner": "Dana",
+    "enrichment": "skipped_no_domain"
+  },
+  "L08": {
+    "status": "rejected_invalid"
+  },
+  "L09": {
+    "status": "processed",
+    "tier": "nurture",
+    "owner": "Marco"
+  },
+  "L10": {
+    "status": "processed",
+    "tier": "mid_market",
+    "owner": "Marco",
+    "enrichment": "timeout_fallback",
+    "retries": 2
+  },
+  "L11": {
+    "status": "processed",
+    "tier": "enterprise",
+    "owner": "Asha",
+    "enrichment": "ok",
+    "retries": 2
+  },
+  "L12": {
+    "status": "rejected_spam"
+  },
+  "L13": {
+    "status": "processed",
+    "tier": "mid_market",
+    "owner": "Marco"
+  },
+  "L14": {
+    "status": "processed",
+    "tier": "enterprise",
+    "owner": "Asha",
+    "sla": "met"
+  },
+  "L15": {
+    "status": "updated_existing",
+    "tier": "nurture",
+    "owner": "Marco",
+    "review_flag": true
+  },
+  "L16": {
+    "status": "processed",
+    "tier": "mid_market",
+    "owner": "Marco"
+  },
+  "L17": {
+    "status": "updated_existing",
+    "tier": "mid_market",
+    "owner": "Luke"
+  },
+  "L18": {
+    "status": "dead_letter",
+    "tier": "mid_market"
+  },
+  "L19": {
+    "status": "processed",
+    "tier": "nurture",
+    "owner": "Dana",
+    "review_flag": true
+  },
+  "L20": {
+    "status": "processed",
+    "tier": "enterprise",
+    "owner": "Rita"
+  }
+}

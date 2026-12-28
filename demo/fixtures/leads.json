@@ -1,0 +1,235 @@
+[
+  {
+    "id": "L01",
+    "source": "form",
+    "payload": {
+      "full_name": "Priya Nair",
+      "email": "priya@acmecorp.com",
+      "company": "Acme Corp",
+      "website": "acmecorp.com",
+      "phone": "+1 415 555 0134",
+      "message": "We need a new website and a marketing retainer. Budget is approved and we want to start this month.",
+      "region": "AMER"
+    }
+  },
+  {
+    "id": "L02",
+    "source": "webhook",
+    "payload": {
+      "name": "Tom Becker",
+      "work_email": "Tom@BrightLabs.io",
+      "company": "BrightLabs",
+      "website": "https://www.brightlabs.io",
+      "phone": "+1 212 555 0188",
+      "message": "Looking for a quote on SEO and content for Q1.",
+      "region": "AMER"
+    }
+  },
+  {
+    "id": "L03",
+    "source": "form",
+    "payload": {
+      "full_name": "Sara Lindqvist",
+      "email": "sara@globex.com",
+      "company": "Globex",
+      "website": "globex.com",
+      "phone": "+46 8 555 01 22",
+      "message": "Urgent: need a proposal for a global rebrand. Budget approved.",
+      "region": "EMEA"
+    },
+    "sim_claim_minutes": 12
+  },
+  {
+    "id": "L04",
+    "source": "form",
+    "payload": {
+      "full_name": "Priya Nair",
+      "email": "priya@acmecorp.com",
+      "company": "Acme Corp",
+      "website": "acmecorp.com",
+      "phone": "+1 415 555 0134",
+      "message": "We need a new website and a marketing retainer. Budget is approved and we want to start this month.",
+      "region": "AMER"
+    }
+  },
+  {
+    "id": "L05",
+    "source": "email",
+    "payload": {
+      "from": "priya@acmecorp.com",
+      "name": "Priya Nair",
+      "company": "Acme Corp",
+      "body": "Following up: can we get a call tomorrow about the retainer?",
+      "region": "AMER"
+    }
+  },
+  {
+    "id": "L06",
+    "source": "form",
+    "payload": {
+      "full_name": "John Doe",
+      "email": "john.doe@@gmail",
+      "message": "Please contact me about pricing.",
+      "region": "AMER"
+    }
+  },
+  {
+    "id": "L07",
+    "source": "form",
+    "payload": {
+      "full_name": "Mike Ross",
+      "email": "mike.r@gmail.com",
+      "company": "Mike's Studio",
+      "message": "Need a logo and small site, budget around 2k.",
+      "region": "AMER"
+    }
+  },
+  {
+    "id": "L08",
+    "source": "webhook",
+    "payload": {
+      "name": "No Email",
+      "message": "call me"
+    }
+  },
+  {
+    "id": "L09",
+    "source": "email",
+    "payload": {
+      "from": "alex@inbox-corp.com",
+      "name": "Alex Kim",
+      "company": "Inbox Corp",
+      "body": "Just browsing, send me some info sometime.",
+      "region": "EMEA"
+    }
+  },
+  {
+    "id": "L10",
+    "source": "form",
+    "payload": {
+      "full_name": "Nina Patel",
+      "email": "nina@slowcorp.io",
+      "company": "SlowCorp",
+      "phone": "+44 20 7946 0958",
+      "message": "Interested in a demo of your services, need it ASAP.",
+      "region": "EMEA"
+    }
+  },
+  {
+    "id": "L11",
+    "source": "booking",
+    "payload": {
+      "full_name": "Omar Haddad",
+      "email": "omar@flaky.io",
+      "company": "FlakyIO",
+      "domain": "flaky.io",
+      "phone": "+61 2 5550 0199",
+      "notes": "Booked a demo to discuss pricing and a proposal.",
+      "region": "APAC"
+    }
+  },
+  {
+    "id": "L12",
+    "source": "form",
+    "payload": {
+      "full_name": "SEO Bot",
+      "email": "seo@rankfast.biz",
+      "company": "RankFast",
+      "message": "Guaranteed rankings!! Buy now: cheap backlinks, 100% results."
+    }
+  },
+  {
+    "id": "L13",
+    "source": "form",
+    "payload": {
+      "full_name": "Lena Fischer",
+      "email": "lena@northwind.de",
+      "company": "Northwind",
+      "phone": "+49 30 5550 123",
+      "message": "We want to talk about a consulting-support retainer starting next quarter.",
+      "region": "EMEA"
+    }
+  },
+  {
+    "id": "L14",
+    "source": "booking",
+    "payload": {
+      "full_name": "Kenji Sato",
+      "email": "kenji@apacdigital.sg",
+      "company": "APAC Digital",
+      "phone": "+65 6555 0147",
+      "notes": "Demo booked. Budget approved for Q1 campaign rollout.",
+      "region": "APAC"
+    },
+    "sim_claim_minutes": 4
+  },
+  {
+    "id": "L15",
+    "source": "form",
+    "payload": {
+      "full_name": "Jane Cole",
+      "email": "jane@oldclient.com",
+      "company": "OldClient",
+      "phone": "+44 20 7946 0000",
+      "message": "We'd like to renew and expand our contract.",
+      "region": "EMEA"
+    }
+  },
+  {
+    "id": "L16",
+    "source": "form",
+    "payload": {
+      "full_name": "Chris Doe",
+      "email": "chris@staffpro.co.uk",
+      "company": "StaffPro",
+      "phone": "12-34",
+      "message": "Need a quote on a recruitment site, ASAP.",
+      "region": "EMEA"
+    }
+  },
+  {
+    "id": "L17",
+    "source": "form",
+    "payload": {
+      "full_name": "Tom Becker",
+      "email": "TOM@BRIGHTLABS.IO",
+      "company": "BrightLabs",
+      "message": "Quick follow up on my quote request, please send ASAP.",
+      "region": "AMER"
+    }
+  },
+  {
+    "id": "L18",
+    "source": "form",
+    "payload": {
+      "full_name": "Dev Shah",
+      "email": "dev@crmfail.test",
+      "company": "CRMFail",
+      "message": "Need an urgent proposal, budget approved.",
+      "region": "AMER"
+    }
+  },
+  {
+    "id": "L19",
+    "source": "form",
+    "payload": {
+      "full_name": "Rosa Diaz",
+      "email": "rosa@tinystartup.co",
+      "company": "TinyStartup",
+      "message": "Hello, we are exploring options and would like to learn more about what you offer for our team.",
+      "region": "AMER"
+    }
+  },
+  {
+    "id": "L20",
+    "source": "webhook",
+    "payload": {
+      "name": "Hans Meyer",
+      "work_email": "hans@globex.com",
+      "company": "Globex",
+      "phone": "+49 89 5550 777",
+      "message": "Urgent request for a proposal, budget approved.",
+      "region": "EMEA"
+    }
+  }
+]

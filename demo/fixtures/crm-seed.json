@@ -1,0 +1,13 @@
+[
+  {
+    "email": "jane@oldclient.com",
+    "name": "Jane Cole",
+    "company": "OldClient",
+    "owner": "Marco",
+    "score": 30,
+    "tier": "nurture",
+    "sources": [
+      "import"
+    ]
+  }
+]

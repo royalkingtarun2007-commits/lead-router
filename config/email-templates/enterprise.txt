@@ -1,0 +1,10 @@
+Subject: Thanks, {name} - let's talk this week
+
+Hi {name},
+
+Thanks for reaching out about {company}. Given what you described, I'd like to set up a short call to understand your goals and timeline. I'm {owner} and I'll be your point of contact.
+
+Are you free for 20 minutes in the next day or two?
+
+Best,
+{owner}

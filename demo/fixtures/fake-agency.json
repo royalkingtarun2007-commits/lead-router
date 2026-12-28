@@ -1,0 +1,11 @@
+{
+  "name": "Northlight Digital (fictional)",
+  "description": "Small web and marketing agency with a 4-person sales team across three regions.",
+  "target_first_response_minutes": 5,
+  "tiers": {
+    "enterprise": "score 70+ or VIP account; senior owner; 5 min SLA",
+    "mid_market": "score 40-69; 15 min SLA",
+    "nurture": "score under 40; 60 min SLA"
+  },
+  "team": "See config/routing-config.json (Asha APAC, Marco EMEA, Dana + Luke AMER, Rita manager/overflow)"
+}
